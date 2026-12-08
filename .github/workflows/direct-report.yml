@@ -62,7 +62,7 @@ jobs:
       - name: Fetch paid vs organic traffic split (Metrika)
         if: ${{ env.METRIKA_TOKEN != '' }}
         env:
-          DAYS: "400"
+          DAYS: "270"   # Metrika Stat API rejects wider windows for this query as "too complicated"
           FORCE_TRAFFIC: ${{ inputs.force_ai && '1' || '0' }}
         run: python scripts/fetch_traffic.py
       - name: Commit data
