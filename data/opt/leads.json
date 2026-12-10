@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T03:35:17Z",
+  "generated_at": "2026-12-10T18:58:56Z",
   "source": "Google Sheets (Урал-К + Технорес), автообновление каждые 3 часа",
   "period": [
    "2026-10-25",
@@ -11,14 +11,14 @@
  },
  "totals": {
   "leads": 63,
-  "revenue": 5958500.76,
-  "events_with_revenue": 17
+  "revenue": 5989451.09,
+  "events_with_revenue": 18
  },
  "by_city": [
   {
    "key": "Челябинск",
    "leads": 20,
-   "revenue": 1240928.64
+   "revenue": 1271878.97
   },
   {
    "key": "Уфа",
@@ -45,12 +45,12 @@
   {
    "key": "Технорес",
    "leads": 46,
-   "revenue": 5096357.79
+   "revenue": 5119967.0
   },
   {
    "key": "Урал-К",
    "leads": 17,
-   "revenue": 862142.97
+   "revenue": 869484.09
   }
  ],
  "by_format": [
@@ -62,7 +62,7 @@
   {
    "key": "Сайт",
    "leads": 15,
-   "revenue": 1484231.64
+   "revenue": 1515181.97
   },
   {
    "key": "Почта",
@@ -127,7 +127,7 @@
    "subbrand": "Технорес",
    "date": "2026-11-21",
    "order_no": "КЛ26-002848",
-   "revenue": 94826.04,
+   "revenue": 118435.25,
    "leads": 1
   },
   {
@@ -191,6 +191,15 @@
    "date": "2026-11-25",
    "order_no": "КЛ26-002878",
    "revenue": 10400.0,
+   "leads": 1
+  },
+  {
+   "city": "Челябинск",
+   "format_label": "Сайт",
+   "subbrand": "Урал-К",
+   "date": "2026-11-24",
+   "order_no": "КЛ26-002852",
+   "revenue": 7341.12,
    "leads": 1
   },
   {
@@ -289,15 +298,6 @@
    "subbrand": "Урал-К",
    "date": "2026-11-18",
    "order_no": null,
-   "revenue": 0.0,
-   "leads": 1
-  },
-  {
-   "city": "Челябинск",
-   "format_label": "Сайт",
-   "subbrand": "Урал-К",
-   "date": "2026-11-24",
-   "order_no": "КЛ26-002852",
    "revenue": 0.0,
    "leads": 1
   },
