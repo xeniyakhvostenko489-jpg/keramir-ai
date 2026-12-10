@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T12:03:33Z",
+  "generated_at": "2026-12-10T03:35:17Z",
   "source": "Google Sheets (Урал-К + Технорес), автообновление каждые 3 часа",
   "period": [
    "2026-10-25",
@@ -66,12 +66,12 @@
   },
   {
    "key": "Почта",
-   "leads": 12,
+   "leads": 13,
    "revenue": 3615975.87
   },
   {
    "key": "Не указано",
-   "leads": 7,
+   "leads": 6,
    "revenue": 0.0
   }
  ],
@@ -321,7 +321,7 @@
   },
   {
    "city": "Екатеринбург",
-   "format_label": "Не указано",
+   "format_label": "Почта",
    "subbrand": "Урал-К",
    "date": "2026-12-08",
    "order_no": null,
