@@ -25,9 +25,29 @@ h1{font-size:22px;font-weight:650;margin:0 0 6px}
 .card p{margin:0;color:var(--text2);font-size:13px;line-height:1.55}
 .go{margin-top:14px;font-size:12.5px;color:var(--accent);font-weight:600}
 .foot{margin-top:40px;font-size:12px;color:var(--text3)}
+.pwgate{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:20px}
+.pwgate[hidden]{display:none}
+.pwgate-box{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:32px 28px;max-width:320px;width:100%;text-align:center;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.pwgate-box h2{font-size:17px;font-weight:650;margin:0 0 6px}
+.pwgate-box p{margin:0 0 18px;color:var(--text2);font-size:13px}
+.pwgate-box input{width:100%;padding:10px 12px;border:1px solid var(--border-s);border-radius:8px;font-size:14px;margin-bottom:10px;box-sizing:border-box;background:var(--surface);color:var(--text)}
+.pwgate-box button{width:100%;padding:10px 12px;border:none;border-radius:8px;background:var(--accent);color:#fff;font-size:14px;font-weight:600;cursor:pointer}
+.pwgate-box button:hover{opacity:.92}
+.pwgate-err{color:var(--accent);font-size:12.5px;margin:0 0 10px;min-height:1em}
 </style>
 </head>
 <body>
+<div class="pwgate" id="pwgate">
+  <div class="pwgate-box">
+    <h2>Доступ по паролю</h2>
+    <p>Введите пароль, чтобы открыть дэшборды.</p>
+    <form id="pwform" autocomplete="off">
+      <input type="password" id="pwinput" placeholder="Пароль" autofocus>
+      <div class="pwgate-err" id="pwerr"></div>
+      <button type="submit">Войти</button>
+    </form>
+  </div>
+</div>
 <div class="wrap">
   <h1>Проекты</h1>
   <div class="sub">Выберите проект — внутри дэшборда можно переключиться между видами «Маркетолог» и «Управленец».</div>
@@ -53,5 +73,24 @@ h1{font-size:22px;font-weight:650;margin:0 0 6px}
   </div>
   <div class="foot">Данные обновляются по расписанию (GitHub Actions) раз в 3 часа отдельно для каждого проекта.</div>
 </div>
+<script>
+(function(){
+  var KEY='km_dash_auth';
+  var gate=document.getElementById('pwgate');
+  if(localStorage.getItem(KEY)==='1'){ gate.hidden=true; return; }
+  document.getElementById('pwform').addEventListener('submit', function(e){
+    e.preventDefault();
+    var val=document.getElementById('pwinput').value.trim().toLowerCase();
+    if(val==='пароль'){
+      localStorage.setItem(KEY,'1');
+      gate.hidden=true;
+    } else {
+      document.getElementById('pwerr').textContent='Неверный пароль';
+      document.getElementById('pwinput').value='';
+      document.getElementById('pwinput').focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>

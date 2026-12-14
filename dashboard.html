@@ -376,9 +376,48 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--te
   .top{padding:10px 16px}.wrap{padding-inline:16px}
   .period-note{margin-left:0}
 }
+.pwgate{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:20px}
+.pwgate[hidden]{display:none}
+.pwgate-box{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:32px 28px;max-width:320px;width:100%;text-align:center;box-shadow:var(--shadow)}
+.pwgate-box h2{font-size:17px;font-weight:650;margin:0 0 6px}
+.pwgate-box p{margin:0 0 18px;color:var(--text2);font-size:13px}
+.pwgate-box input{width:100%;padding:10px 12px;border:1px solid var(--border-s);border-radius:8px;font-size:14px;margin-bottom:10px;box-sizing:border-box;background:var(--surface);color:var(--text)}
+.pwgate-box button{width:100%;padding:10px 12px;border:none;border-radius:8px;background:var(--accent);color:#fff;font-size:14px;font-weight:600;cursor:pointer}
+.pwgate-box button:hover{opacity:.92}
+.pwgate-err{color:var(--accent);font-size:12.5px;margin:0 0 10px;min-height:1em}
 </style>
 </head>
 <body>
+<div class="pwgate" id="pwgate">
+  <div class="pwgate-box">
+    <h2>Доступ по паролю</h2>
+    <p>Введите пароль, чтобы открыть дэшборд.</p>
+    <form id="pwform" autocomplete="off">
+      <input type="password" id="pwinput" placeholder="Пароль" autofocus>
+      <div class="pwgate-err" id="pwerr"></div>
+      <button type="submit">Войти</button>
+    </form>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='km_dash_auth';
+  var gate=document.getElementById('pwgate');
+  if(localStorage.getItem(KEY)==='1'){ gate.hidden=true; return; }
+  document.getElementById('pwform').addEventListener('submit', function(e){
+    e.preventDefault();
+    var val=document.getElementById('pwinput').value.trim().toLowerCase();
+    if(val==='пароль'){
+      localStorage.setItem(KEY,'1');
+      gate.hidden=true;
+    } else {
+      document.getElementById('pwerr').textContent='Неверный пароль';
+      document.getElementById('pwinput').value='';
+      document.getElementById('pwinput').focus();
+    }
+  });
+})();
+</script>
 <header class="top">
   <a href="index.html" class="logo" id="logoLink" title="Все проекты" style="text-decoration:none">КМ</a>
   <div>
