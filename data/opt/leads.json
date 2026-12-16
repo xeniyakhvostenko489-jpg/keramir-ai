@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T23:51:18Z",
+  "generated_at": "2026-12-16T11:55:27Z",
   "source": "Google Sheets (Урал-К + Технорес), автообновление каждые 3 часа",
   "period": [
    "2026-10-25",
@@ -11,14 +11,14 @@
  },
  "totals": {
   "leads": 67,
-  "revenue": 5996319.89,
-  "events_with_revenue": 19
+  "revenue": 6093152.69,
+  "events_with_revenue": 21
  },
  "by_city": [
   {
    "key": "Челябинск",
    "leads": 22,
-   "revenue": 1271878.97
+   "revenue": 1368711.77
   },
   {
    "key": "Уфа",
@@ -45,7 +45,7 @@
   {
    "key": "Технорес",
    "leads": 49,
-   "revenue": 5126835.8
+   "revenue": 5223668.6
   },
   {
    "key": "Урал-К",
@@ -57,12 +57,12 @@
   {
    "key": "Звонок",
    "leads": 32,
-   "revenue": 865162.05
+   "revenue": 930178.05
   },
   {
    "key": "Сайт",
    "leads": 15,
-   "revenue": 1515181.97
+   "revenue": 1546998.77
   },
   {
    "key": "Почта",
@@ -131,6 +131,15 @@
    "leads": 1
   },
   {
+   "city": "Челябинск",
+   "format_label": "Звонок",
+   "subbrand": "Технорес",
+   "date": "2026-12-14",
+   "order_no": "УК26-032563",
+   "revenue": 65016.0,
+   "leads": 1
+  },
+  {
    "city": "Уфа",
    "format_label": "Звонок",
    "subbrand": "Урал-К",
@@ -164,6 +173,15 @@
    "date": "2026-11-20",
    "order_no": "УК26-030527",
    "revenue": 33954.0,
+   "leads": 1
+  },
+  {
+   "city": "Челябинск",
+   "format_label": "Сайт",
+   "subbrand": "Технорес",
+   "date": "2026-12-09",
+   "order_no": "УК26-032589",
+   "revenue": 31816.8,
    "leads": 1
   },
   {
@@ -644,15 +662,6 @@
    "leads": 1
   },
   {
-   "city": "Челябинск",
-   "format_label": "Сайт",
-   "subbrand": "Технорес",
-   "date": "2026-12-09",
-   "order_no": null,
-   "revenue": 0.0,
-   "leads": 1
-  },
-  {
    "city": "Екатеринбург",
    "format_label": "Сайт",
    "subbrand": "Технорес",
@@ -666,15 +675,6 @@
    "format_label": "Звонок",
    "subbrand": "Технорес",
    "date": "2026-12-11",
-   "order_no": null,
-   "revenue": 0.0,
-   "leads": 1
-  },
-  {
-   "city": "Челябинск",
-   "format_label": "Звонок",
-   "subbrand": "Технорес",
-   "date": "2026-12-14",
    "order_no": null,
    "revenue": 0.0,
    "leads": 1
