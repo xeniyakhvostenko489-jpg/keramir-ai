@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T01:54:40Z",
+  "generated_at": "2026-12-17T10:29:34Z",
   "source": "Google Sheets (Урал-К + Технорес), автообновление каждые 3 часа",
   "period": [
    "2026-10-25",
@@ -11,8 +11,8 @@
  },
  "totals": {
   "leads": 67,
-  "revenue": 6093152.69,
-  "events_with_revenue": 21
+  "revenue": 6475152.69,
+  "events_with_revenue": 23
  },
  "by_city": [
   {
@@ -23,12 +23,12 @@
   {
    "key": "Уфа",
    "leads": 14,
-   "revenue": 983104.95
+   "revenue": 1283104.95
   },
   {
    "key": "Тюмень",
    "leads": 12,
-   "revenue": 3681787.36
+   "revenue": 3763787.36
   },
   {
    "key": "Екатеринбург",
@@ -45,7 +45,7 @@
   {
    "key": "Технорес",
    "leads": 49,
-   "revenue": 5223668.6
+   "revenue": 5605668.6
   },
   {
    "key": "Урал-К",
@@ -57,7 +57,7 @@
   {
    "key": "Звонок",
    "leads": 32,
-   "revenue": 930178.05
+   "revenue": 1312178.05
   },
   {
    "key": "Сайт",
@@ -122,12 +122,30 @@
    "leads": 1
   },
   {
+   "city": "Уфа",
+   "format_label": "Звонок",
+   "subbrand": "Технорес",
+   "date": "2026-12-08",
+   "order_no": "УК26-032004 / УК26-032015",
+   "revenue": 300000.0,
+   "leads": 1
+  },
+  {
    "city": "Челябинск",
    "format_label": "Сайт",
    "subbrand": "Технорес",
    "date": "2026-11-21",
    "order_no": "КЛ26-002848",
    "revenue": 118435.25,
+   "leads": 1
+  },
+  {
+   "city": "Тюмень",
+   "format_label": "Звонок",
+   "subbrand": "Технорес",
+   "date": "2026-12-02",
+   "order_no": null,
+   "revenue": 82000.0,
    "leads": 1
   },
   {
@@ -626,15 +644,6 @@
    "leads": 1
   },
   {
-   "city": "Тюмень",
-   "format_label": "Звонок",
-   "subbrand": "Технорес",
-   "date": "2026-12-02",
-   "order_no": null,
-   "revenue": 0.0,
-   "leads": 1
-  },
-  {
    "city": "Уфа",
    "format_label": "Звонок",
    "subbrand": "Технорес",
@@ -649,15 +658,6 @@
    "subbrand": "Технорес",
    "date": "2026-12-04",
    "order_no": null,
-   "revenue": 0.0,
-   "leads": 1
-  },
-  {
-   "city": "Уфа",
-   "format_label": "Звонок",
-   "subbrand": "Технорес",
-   "date": "2026-12-08",
-   "order_no": "УК26-032004 / УК26-032015",
    "revenue": 0.0,
    "leads": 1
   },
