@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T10:50:25Z",
+  "generated_at": "2026-12-23T19:22:32Z",
   "source": "Google Sheets (Урал-К + Технорес), автообновление каждые 3 часа",
   "period": [
    "2026-10-25",
@@ -56,8 +56,8 @@
  "by_format": [
   {
    "key": "Звонок",
-   "leads": 33,
-   "revenue": 1352318.77
+   "leads": 34,
+   "revenue": 1365411.25
   },
   {
    "key": "Сайт",
@@ -71,8 +71,8 @@
   },
   {
    "key": "Не указано",
-   "leads": 7,
-   "revenue": 13092.48
+   "leads": 6,
+   "revenue": 0.0
   }
  ],
  "events": [
@@ -240,7 +240,7 @@
   },
   {
    "city": "Тюмень",
-   "format_label": "Не указано",
+   "format_label": "Звонок",
    "subbrand": "Технорес",
    "date": "2026-12-14",
    "order_no": "КЛ26-003002",
@@ -414,7 +414,7 @@
    "format_label": "Почта",
    "subbrand": "Урал-К",
    "date": "2026-12-11",
-   "order_no": "номер заказа?",
+   "order_no": null,
    "revenue": 0.0,
    "leads": 1
   },
